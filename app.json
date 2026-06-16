@@ -11,6 +11,7 @@
       "icon": "./assets/expo.icon"
     },
     "android": {
+      "package": "com.myspl.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -25,6 +26,9 @@
     },
     "plugins": [
       "expo-router",
+      "expo-dev-client",
+      "expo-location",
+      "@maplibre/maplibre-react-native",
       [
         "expo-splash-screen",
         {
@@ -39,6 +43,9 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
+    },
+    "extra": {
+      "barikoiApiKey": "bkoi_14169fbdb1da4f398edd099fa50ce83d3be4b611dc38ed301c4ba3ab8a5beab1"
     }
   }
 }
